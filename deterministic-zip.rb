@@ -2,16 +2,16 @@
 
 class DeterministicZip < Formula
     desc "Simple (almost drop-in) replacement for zip that produces deterministic files."
-    version "7.1.0"
+    version "7.2.0"
 
     on_macos do
       on_intel do
-        url "https://github.com/timo-reymann/deterministic-zip/releases/download/7.1.0/deterministic-zip_darwin-amd64"
-        sha256 "b080f3c378f09131166848a504ff62f3d29394f89b36c3564963d45b0ca07abc"
+        url "https://github.com/timo-reymann/deterministic-zip/releases/download/7.2.0/deterministic-zip_darwin-amd64"
+        sha256 "29dad72e9379b5cf3eb8acf1ac0c2522ba036fc6e0f1e91c3b286957e9b43f93"
       end
       on_arm do
-        url "https://github.com/timo-reymann/deterministic-zip/releases/download/7.1.0/deterministic-zip_darwin-arm64"
-        sha256 "9814a93f65b7a3519fc05228baa60b2f87746da846532d1ca2c94e6bded23f72"
+        url "https://github.com/timo-reymann/deterministic-zip/releases/download/7.2.0/deterministic-zip_darwin-arm64"
+        sha256 "d2feeecb08c48746e46b5db7eb6b1d920b2f1f776396fcded77ec56fae93c6c3"
       end
     end
 
